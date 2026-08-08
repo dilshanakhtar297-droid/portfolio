@@ -1,0 +1,17 @@
+{
+  "name": "dilshan-akhtar-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --port 5173",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lenis": "^1.1.20"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}

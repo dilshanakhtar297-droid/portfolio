@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dilshan Akhtar — Cinematic Portfolio</title>
+  <meta name="description" content="Dilshan Akhtar — Entrepreneur, deep tech builder, and multidisciplinary creator across 9 distinct dimensions." />
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dilshan Akhtar — Cinematic Portfolio" />
+  <meta property="og:description" content="Entrepreneur, deep tech builder, and multidisciplinary creator across 9 distinct dimensions." />
+  <meta property="og:image" content="/assets/hero-portrait.png" />
+  <meta name="theme-color" content="#04060a" />
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- Atmospheric Noise & Particle Canvas -->
+  <div class="noise-overlay"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-aura"></div>
+
+  <!-- Branded Cinematic Loader -->
+  <div id="loader-screen" class="loader-screen">
+    <div class="loader-content">
+      <div class="loader-monogram">DA</div>
+      <div class="loader-bar-wrap">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+      <div class="loader-status">Initializing Studio Stage</div>
+    </div>
+  </div>
+
+  <!-- Persistent Minimal Nav -->
+  <header class="header-nav">
+    <div class="nav-left">
+      <a href="#hero" class="brand-monogram interactive" aria-label="Home">
+        <div class="monogram-box">DA</div>
+        <span class="brand-name-subtle">Dilshan Akhtar</span>
+      </a>
+    </div>
+
+    <div class="nav-right">
+      <!-- Procedural Web Audio Synthesizer Toggle -->
+      <button id="audio-toggle" class="audio-btn interactive" aria-label="Toggle soundscape">
+        <div class="audio-bars">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <span class="audio-label">Sound</span>
+      </button>
+
+      <!-- Menu Button -->
+      <button id="menu-toggle" class="menu-btn interactive" aria-label="Open navigation menu">
+        <span class="menu-text">Menu</span>
+        <div class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+    </div>
+  </header>
+
+  <!-- Side Progress Rail (9 Identities) -->
+  <nav id="progress-rail" class="progress-rail" aria-label="Section progress"></nav>
+
+  <!-- Main Scroll Viewport -->
+  <main id="app-container">
+
+    <!-- Hero Section — "The Portrait" Stage -->
+    <section id="hero" class="hero-stage">
+      <div class="hero-sticky-frame">
+        <!-- Overhead Cinematic Spotlight Glow & Beam -->
+        <div class="hero-spotlight"></div>
+        <div class="hero-spotlight-beam"></div>
+
+        <!-- Sticky Hero Subject (Portrait with Camera Parallax) -->
+        <div class="hero-portrait-wrap">
+          <img 
+            src="/assets/hero-portrait.png" 
+            alt="Dilshan Akhtar" 
+            class="hero-portrait-img"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+
+        <!-- Staggered Hero Typography Overlay -->
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="hero-eyebrow-pulse"></span>
+            <span>Personal Brand Film</span>
+          </div>
+
+          <h1 class="hero-title">
+            Dilshan
+            <span class="title-thin">Akhtar</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Entrepreneur, engineer, and maker across everything worth doing well.
+          </p>
+
+          <div class="hero-dimensions-pill">
+            <span>9 Dimensions</span>
+            <span>•</span>
+            <span>Scroll to explore</span>
+          </div>
+        </div>
+
+        <!-- Scroll Cue Indicator -->
+        <div class="hero-scroll-cue">
+          <span class="scroll-cue-text">Scroll</span>
+          <div class="scroll-cue-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The 9 Identity Dimensions Section -->
+    <section class="identities-container">
+      <div class="section-stage-header">
+        <span class="stage-label">The Polymathic Spectrum</span>
+        <h2 class="stage-title">Nine Dimensions of Craft</h2>
+        <p class="stage-desc">
+          Exploring the intersection of venture architecture, computational engineering, culinary science, visual artistry, and elite athleticism.
+        </p>
+      </div>
+
+      <!-- Dynamically Injected 9 Identity Rows (Alternating left/right) -->
+      <div id="identities-list"></div>
+    </section>
+
+    <!-- Footer / Contact Stage -->
+    <footer id="contact" class="footer-stage">
+      <div class="footer-spotlight-subtle"></div>
+      
+      <div class="footer-content">
+        <span class="footer-eyebrow">The Convergence</span>
+        <h2 class="footer-title">Let's build something extraordinary.</h2>
+        <p class="footer-subtitle">
+          Whether you're looking to launch a breakthrough venture, engineer intelligent systems, or collaborate on creative direction — let's start the conversation.
+        </p>
+
+        <!-- Copy Email Trigger Box -->
+        <div class="footer-email-box interactive">
+          <span id="footer-email" class="footer-email-text">dilshanakhtar297@gmail.com</span>
+          <button id="copy-email-btn" class="copy-email-btn interactive" aria-label="Copy email address">
+            Copy Email
+          </button>
+        </div>
+
+        <!-- Social Link Bar -->
+        <div class="footer-social-links">
+          <a href="https://www.linkedin.com/in/dilshan-akhtar-689722234" target="_blank" rel="noopener noreferrer" class="social-link-item interactive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/dilshanakhtar297-droid" target="_blank" rel="noopener noreferrer" class="social-link-item interactive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.instagram.com/dilshan_akhtar_" target="_blank" rel="noopener noreferrer" class="social-link-item interactive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-link-item interactive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+            <span>X / Twitter</span>
+          </a>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <span>© 2026 Dilshan Akhtar. All rights reserved.</span>
+          <span>Designed as a cinematic personal brand film.</span>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Fullscreen Navigation Drawer / Quick Jump -->
+  <div id="drawer-menu" class="drawer-menu">
+    <div class="drawer-container">
+      <div class="drawer-header">
+        <span class="drawer-title">Explore Dimensions</span>
+        <button id="drawer-close" class="copy-email-btn interactive" aria-label="Close menu">Close [ESC]</button>
+      </div>
+
+      <div id="drawer-grid" class="drawer-nav-grid"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Message -->
+  <div id="toast" class="toast-msg"></div>
+
+  <!-- Application Entry Point -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
